@@ -642,5 +642,97 @@
 "count": 40,
 "set": "Cambridge IELTS 13 General Training",
 "gt": true
+},
+{
+"id": "L1205",
+"type": "Listening",
+"minutes": 0,
+"duration": 1835,
+"count": 40,
+"title": "Cambridge IELTS 12 – Test 5 – Listening",
+"source": "Cam 12 GT · Test 5",
+"audio": "audio/L1205.mp3",
+"set": "Cambridge IELTS 12 General Training"
+},
+{
+"id": "G1205",
+"type": "Reading",
+"title": "Cambridge IELTS 12 General Training – Test 5 – Reading",
+"source": "Cam 12 GT · Test 5",
+"minutes": 60,
+"audio": "",
+"duration": 0,
+"count": 40,
+"set": "Cambridge IELTS 12 General Training",
+"gt": true
+},
+{
+"id": "L1206",
+"type": "Listening",
+"minutes": 0,
+"duration": 1958,
+"count": 40,
+"title": "Cambridge IELTS 12 – Test 6 – Listening",
+"source": "Cam 12 GT · Test 6",
+"audio": "audio/L1206.mp3",
+"set": "Cambridge IELTS 12 General Training"
+},
+{
+"id": "G1206",
+"type": "Reading",
+"title": "Cambridge IELTS 12 General Training – Test 6 – Reading",
+"source": "Cam 12 GT · Test 6",
+"minutes": 60,
+"audio": "",
+"duration": 0,
+"count": 40,
+"set": "Cambridge IELTS 12 General Training",
+"gt": true
+},
+{
+"id": "L1207",
+"type": "Listening",
+"minutes": 0,
+"duration": 1983,
+"count": 40,
+"title": "Cambridge IELTS 12 – Test 7 – Listening",
+"source": "Cam 12 GT · Test 7",
+"audio": "audio/L1207.mp3",
+"set": "Cambridge IELTS 12 General Training"
+},
+{
+"id": "G1207",
+"type": "Reading",
+"title": "Cambridge IELTS 12 General Training – Test 7 – Reading",
+"source": "Cam 12 GT · Test 7",
+"minutes": 60,
+"audio": "",
+"duration": 0,
+"count": 40,
+"set": "Cambridge IELTS 12 General Training",
+"gt": true
+},
+{
+"id": "L1208",
+"type": "Listening",
+"minutes": 0,
+"duration": 1787,
+"count": 40,
+"title": "Cambridge IELTS 12 – Test 8 – Listening",
+"source": "Cam 12 GT · Test 8",
+"audio": "audio/L1208.mp3",
+"set": "Cambridge IELTS 12 General Training"
+},
+{
+"id": "G1208",
+"type": "Reading",
+"title": "Cambridge IELTS 12 General Training – Test 8 – Reading",
+"source": "Cam 12 GT · Test 8",
+"minutes": 60,
+"audio": "",
+"duration": 0,
+"count": 40,
+"set": "Cambridge IELTS 12 General Training",
+"gt": true
 }
 ]
