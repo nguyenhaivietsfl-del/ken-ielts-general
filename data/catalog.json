@@ -734,5 +734,97 @@
 "count": 40,
 "set": "Cambridge IELTS 12 General Training",
 "gt": true
+},
+{
+"id": "L1101",
+"type": "Listening",
+"minutes": 0,
+"duration": 1980,
+"count": 40,
+"title": "Cambridge IELTS 11 – Test 1 – Listening",
+"source": "Cam 11 GT · Test 1",
+"audio": "audio/L1101.mp3",
+"set": "Cambridge IELTS 11 General Training"
+},
+{
+"id": "G1101",
+"type": "Reading",
+"title": "Cambridge IELTS 11 General Training – Test 1 – Reading",
+"source": "Cam 11 GT · Test 1",
+"minutes": 60,
+"audio": "",
+"duration": 0,
+"count": 40,
+"set": "Cambridge IELTS 11 General Training",
+"gt": true
+},
+{
+"id": "L1102",
+"type": "Listening",
+"minutes": 0,
+"duration": 1839,
+"count": 40,
+"title": "Cambridge IELTS 11 – Test 2 – Listening",
+"source": "Cam 11 GT · Test 2",
+"audio": "audio/L1102.mp3",
+"set": "Cambridge IELTS 11 General Training"
+},
+{
+"id": "G1102",
+"type": "Reading",
+"title": "Cambridge IELTS 11 General Training – Test 2 – Reading",
+"source": "Cam 11 GT · Test 2",
+"minutes": 60,
+"audio": "",
+"duration": 0,
+"count": 40,
+"set": "Cambridge IELTS 11 General Training",
+"gt": true
+},
+{
+"id": "L1103",
+"type": "Listening",
+"minutes": 0,
+"duration": 1821,
+"count": 40,
+"title": "Cambridge IELTS 11 – Test 3 – Listening",
+"source": "Cam 11 GT · Test 3",
+"audio": "audio/L1103.mp3",
+"set": "Cambridge IELTS 11 General Training"
+},
+{
+"id": "G1103",
+"type": "Reading",
+"title": "Cambridge IELTS 11 General Training – Test 3 – Reading",
+"source": "Cam 11 GT · Test 3",
+"minutes": 60,
+"audio": "",
+"duration": 0,
+"count": 40,
+"set": "Cambridge IELTS 11 General Training",
+"gt": true
+},
+{
+"id": "L1104",
+"type": "Listening",
+"minutes": 0,
+"duration": 1792,
+"count": 40,
+"title": "Cambridge IELTS 11 – Test 4 – Listening",
+"source": "Cam 11 GT · Test 4",
+"audio": "audio/L1104.mp3",
+"set": "Cambridge IELTS 11 General Training"
+},
+{
+"id": "G1104",
+"type": "Reading",
+"title": "Cambridge IELTS 11 General Training – Test 4 – Reading",
+"source": "Cam 11 GT · Test 4",
+"minutes": 60,
+"audio": "",
+"duration": 0,
+"count": 40,
+"set": "Cambridge IELTS 11 General Training",
+"gt": true
 }
 ]
