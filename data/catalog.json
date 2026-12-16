@@ -550,5 +550,97 @@
 "count": 40,
 "set": "Cambridge IELTS 14 General Training",
 "gt": true
+},
+{
+"id": "L1301",
+"type": "Listening",
+"minutes": 0,
+"duration": 1702,
+"count": 40,
+"title": "Cambridge IELTS 13 – Test 1 – Listening",
+"source": "Cam 13 GT · Test 1",
+"audio": "audio/L1301.mp3",
+"set": "Cambridge IELTS 13 General Training"
+},
+{
+"id": "G1301",
+"type": "Reading",
+"title": "Cambridge IELTS 13 General Training – Test 1 – Reading",
+"source": "Cam 13 GT · Test 1",
+"minutes": 60,
+"audio": "",
+"duration": 0,
+"count": 40,
+"set": "Cambridge IELTS 13 General Training",
+"gt": true
+},
+{
+"id": "L1302",
+"type": "Listening",
+"minutes": 0,
+"duration": 1936,
+"count": 40,
+"title": "Cambridge IELTS 13 – Test 2 – Listening",
+"source": "Cam 13 GT · Test 2",
+"audio": "audio/L1302.mp3",
+"set": "Cambridge IELTS 13 General Training"
+},
+{
+"id": "G1302",
+"type": "Reading",
+"title": "Cambridge IELTS 13 General Training – Test 2 – Reading",
+"source": "Cam 13 GT · Test 2",
+"minutes": 60,
+"audio": "",
+"duration": 0,
+"count": 40,
+"set": "Cambridge IELTS 13 General Training",
+"gt": true
+},
+{
+"id": "L1303",
+"type": "Listening",
+"minutes": 0,
+"duration": 1729,
+"count": 40,
+"title": "Cambridge IELTS 13 – Test 3 – Listening",
+"source": "Cam 13 GT · Test 3",
+"audio": "audio/L1303.mp3",
+"set": "Cambridge IELTS 13 General Training"
+},
+{
+"id": "G1303",
+"type": "Reading",
+"title": "Cambridge IELTS 13 General Training – Test 3 – Reading",
+"source": "Cam 13 GT · Test 3",
+"minutes": 60,
+"audio": "",
+"duration": 0,
+"count": 40,
+"set": "Cambridge IELTS 13 General Training",
+"gt": true
+},
+{
+"id": "L1304",
+"type": "Listening",
+"minutes": 0,
+"duration": 1809,
+"count": 40,
+"title": "Cambridge IELTS 13 – Test 4 – Listening",
+"source": "Cam 13 GT · Test 4",
+"audio": "audio/L1304.mp3",
+"set": "Cambridge IELTS 13 General Training"
+},
+{
+"id": "G1304",
+"type": "Reading",
+"title": "Cambridge IELTS 13 General Training – Test 4 – Reading",
+"source": "Cam 13 GT · Test 4",
+"minutes": 60,
+"audio": "",
+"duration": 0,
+"count": 40,
+"set": "Cambridge IELTS 13 General Training",
+"gt": true
 }
 ]
