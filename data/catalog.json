@@ -182,5 +182,97 @@
 "count": 40,
 "set": "Cambridge IELTS 18 General Training",
 "gt": true
+},
+{
+"id": "L1701",
+"type": "Listening",
+"minutes": 0,
+"duration": 1729,
+"count": 40,
+"title": "Cambridge IELTS 17 – Test 1 – Listening",
+"source": "Cam 17 GT · Test 1",
+"audio": "/ken-ielts/ielts-cam/audio/L1701.mp3",
+"set": "Cambridge IELTS 17 General Training"
+},
+{
+"id": "G1701",
+"type": "Reading",
+"title": "Cambridge IELTS 17 General Training – Test 1 – Reading",
+"source": "Cam 17 GT · Test 1",
+"minutes": 60,
+"audio": "",
+"duration": 0,
+"count": 40,
+"set": "Cambridge IELTS 17 General Training",
+"gt": true
+},
+{
+"id": "L1702",
+"type": "Listening",
+"minutes": 0,
+"duration": 1757,
+"count": 40,
+"title": "Cambridge IELTS 17 – Test 2 – Listening",
+"source": "Cam 17 GT · Test 2",
+"audio": "/ken-ielts/ielts-cam/audio/L1702.mp3",
+"set": "Cambridge IELTS 17 General Training"
+},
+{
+"id": "G1702",
+"type": "Reading",
+"title": "Cambridge IELTS 17 General Training – Test 2 – Reading",
+"source": "Cam 17 GT · Test 2",
+"minutes": 60,
+"audio": "",
+"duration": 0,
+"count": 40,
+"set": "Cambridge IELTS 17 General Training",
+"gt": true
+},
+{
+"id": "L1703",
+"type": "Listening",
+"minutes": 0,
+"duration": 1805,
+"count": 40,
+"title": "Cambridge IELTS 17 – Test 3 – Listening",
+"source": "Cam 17 GT · Test 3",
+"audio": "/ken-ielts/ielts-cam/audio/L1703.mp3",
+"set": "Cambridge IELTS 17 General Training"
+},
+{
+"id": "G1703",
+"type": "Reading",
+"title": "Cambridge IELTS 17 General Training – Test 3 – Reading",
+"source": "Cam 17 GT · Test 3",
+"minutes": 60,
+"audio": "",
+"duration": 0,
+"count": 40,
+"set": "Cambridge IELTS 17 General Training",
+"gt": true
+},
+{
+"id": "L1704",
+"type": "Listening",
+"minutes": 0,
+"duration": 1783,
+"count": 40,
+"title": "Cambridge IELTS 17 – Test 4 – Listening",
+"source": "Cam 17 GT · Test 4",
+"audio": "/ken-ielts/ielts-cam/audio/L1704.mp3",
+"set": "Cambridge IELTS 17 General Training"
+},
+{
+"id": "G1704",
+"type": "Reading",
+"title": "Cambridge IELTS 17 General Training – Test 4 – Reading",
+"source": "Cam 17 GT · Test 4",
+"minutes": 60,
+"audio": "",
+"duration": 0,
+"count": 40,
+"set": "Cambridge IELTS 17 General Training",
+"gt": true
 }
 ]
